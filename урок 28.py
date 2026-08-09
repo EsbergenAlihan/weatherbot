@@ -2,8 +2,8 @@ import telebot
 import requests
 from telebot import types
 
-token = '8870164979:AAHKLOduKUglbd_I-Ykf5RjyxXkwgBF07Jo'
-weather_api = 'aac33d7605490409355488be2f7a43fb'
+token = 'API_KEY'
+weather_api = 'API_KEY'
 
 bot = telebot.TeleBot(token)
 
